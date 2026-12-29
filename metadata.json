@@ -1,0 +1,6 @@
+{
+  "name": "PS2 City Sandbox",
+  "description": "Low-poly PS2-style 3D city sandbox with procedural vehicles, weapons, volumetric fire, and rebuilt console controller mapping.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
